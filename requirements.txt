@@ -1,0 +1,4 @@
+gymnasium
+stable-baselines3
+numpy
+shimmy>=0.2.1
